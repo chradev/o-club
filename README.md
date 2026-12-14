@@ -1,14 +1,16 @@
 # O'Club (Omni-directional Skill Club)
 
-[![Official Portal](https://shields.io)](https://www.radevs.net/chradev/O-Club/)
-[![Master Blueprint](https://shields.io)](https://www.radevs.net/chradev/projects/mViewerJS/mviewerjs.html?file=../../O-Club/blueprint/O-Club_Master_Blueprint_v3.6.md)
-[![License: CC BY-SA 4.0](https://shields.io)](https://creativecommons.org/licenses/by-sa/4.0/)
+<p>
+  <a href="https://www.radevs.net/chradev/O-Club/" target="_blank" rel="noopener noreferrer"><kbd>🌐 Official Portal</kbd></a>
+  <a href="https://radevs.net](https://www.radevs.net/chradev/projects/mViewerJS/mviewerjs.html?file=../../O-Club/blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer"><kbd>📘 Master Blueprint v3.6</kbd></a>
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer"><kbd>📄 License: CC BY-SA 4.0</kbd></a>
+</p>
 
-<img align="left" src="https://www.radevs.net/chradev/O-Club/images/logo-amber.png" alt="O'Club Penrose Triangle Logo" width="135">
+<img align="left" src="https://radevs.net" alt="O'Club Penrose Triangle Logo" width="135">
 
 **An autonomous physical and digital Open Source ecosystem for omni-directional, mutual STEAM learning by doing, Edge AI and robotics experimentation, and circular resource sharing.**
 
-> **Български:** Автономна физическа и дигитална Open Source екосистема за многопосочно взаимно STEAM учене чрез практика, експериментиране с Edge AI и роботика и кръгово споделяне на ресурси без възрастови бариери.
+**Български:** Автономна физическа и дигитална Open Source екосистема за многопосочно взаимно STEAM учене чрез практика, експериментиране с Edge AI и роботика и кръгово споделяне на ресурси без възрастови бариери.
 
 <br clear="left">
 
@@ -16,9 +18,9 @@
 
 ## 🌐 Official Portal & Interactive Documentation
 All latest documents, multilingual one-page summaries (BG / EN / DE / FR), financial simulations, and interactive flipbooks are hosted on the official portal:
-* **Main Portal:** [O'Club Official Web Hub](https://www.radevs.net/chradev/O-Club/)
-* **Master Blueprint v3.6 (Interactive Reader):** [Read in mViewerJS](https://www.radevs.net/chradev/projects/mViewerJS/mviewerjs.html?file=../../O-Club/blueprint/O-Club_Master_Blueprint_v3.6.md)
-* **Master Blueprint v3.6 (Direct PDF):** [Download PDF Document](https://www.radevs.net/chradev/O-Club/blueprint/O-Club_Master_Blueprint_v3.6.pdf)
+* **Main Portal:** <a href="https://www.radevs.net/chradev/O-Club/" target="_blank" rel="noopener noreferrer">O'Club Official Web Hub</a>
+* **Master Blueprint v3.6 (Interactive Reader):** <a href="https://radevs.net](https://www.radevs.net/chradev/projects/mViewerJS/mviewerjs.html?file=../../O-Club/blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer">Read in mViewerJS</a>
+* **Master Blueprint v3.6 (Direct PDF):** <a href="https://radevs.net](https://radevs.net/chradev/O-Club/blueprint/O-Club_Master_Blueprint_v3.6.pdf" target="_blank" rel="noopener noreferrer">Download PDF Document</a>
 
 ---
 
