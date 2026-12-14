@@ -8,9 +8,9 @@
 
 <img align="left" src="https://www.radevs.net/chradev/O-Club/images/logo-amber.png" alt="O'Club Penrose Triangle Logo" width="135">
 
-**An autonomous physical and digital Open Source ecosystem for omni-directional, mutual STEAM learning by doing, Edge AI and robotics experimentation, and circular resource sharing.**
+**An autonomous Open Source ecosystem for omni-directional, mutual STEAM learning by doing, Edge AI and robotics experimentation, and circular resource sharing.**
 
-**Български:** Автономна физическа и дигитална Open Source екосистема за многопосочно взаимно STEAM учене чрез практика, експериментиране с Edge AI и роботика и кръгово споделяне на ресурси без възрастови бариери.
+**Български:** Автономна Open Source екосистема за многопосочно взаимно STEAM учене чрез практика, експериментиране с Edge AI и роботика и кръгово споделяне на ресурси.
 
 <br clear="left">
 
