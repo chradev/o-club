@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://www.radevs.net/chradev/O-Club/" target="_blank" rel="noopener noreferrer"><kbd>🌐 Official Portal</kbd></a>
-  <a href="https://radevs.net](https://www.radevs.net/chradev/projects/mViewerJS/mviewerjs.html?file=../../O-Club/blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer"><kbd>📘 Master Blueprint v3.6</kbd></a>
+  <a href="https://radevs.net](https://www.radevs.net/chradev/projects/mViewerJS/mviewerjs.html?file=/chradev/O-Club/blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer"><kbd>📘 Master Blueprint v3.6</kbd></a>
   <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer"><kbd>📄 License: CC BY-SA 4.0</kbd></a>
 </p>
 
@@ -19,8 +19,8 @@
 ## 🌐 Official Portal & Interactive Documentation
 All latest documents, multilingual one-page summaries (BG / EN / DE / FR), financial simulations, and interactive flipbooks are hosted on the official portal:
 * **Main Portal:** <a href="https://www.radevs.net/chradev/O-Club/" target="_blank" rel="noopener noreferrer">O'Club Official Web Hub</a>
-* **Master Blueprint v3.6 (Interactive Reader):** <a href="https://radevs.net](https://www.radevs.net/chradev/projects/mViewerJS/mviewerjs.html?file=../../O-Club/blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer">Read in mViewerJS</a>
-* **Master Blueprint v3.6 (Direct PDF):** <a href="https://radevs.net](https://radevs.net/chradev/O-Club/blueprint/O-Club_Master_Blueprint_v3.6.pdf" target="_blank" rel="noopener noreferrer">Download PDF Document</a>
+* **Master Blueprint v3.6 (Interactive Reader):** <a href="https://radevs.net](https://www.radevs.net/chradev/projects/mViewerJS/mviewerjs.html?file=/chradev/O-Club/blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer">Read in mViewerJS</a>
+* **Master Blueprint v3.6 (Direct PDF):** <a href="https://radevs.net/chradev/O-Club/blueprint/O-Club_Master_Blueprint_v3.6.pdf" target="_blank" rel="noopener noreferrer">Download PDF Document</a>
 
 ---
 
