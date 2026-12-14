@@ -342,7 +342,7 @@ Uniting all ages — from preschoolers to PhDs and industry veterans — around 
 
 ## 14. Отворен архив, предистория и отправна база знания
 
-<a href="https://www.radevs.net/chradev/" target="_blank"><img src="https://www.radevs.net/chradev/projects/mViewerJS/books/mds/O-Club/O-Club-founder-web-site.png" alt="Отворен архив на Open S.T.E.A.M. и O’Club"></a>
+[![Отворен архив на Open S.T.E.A.M. и O’Club](O-Club-founder-web-site.png)](https://www.radevs.net/chradev/)
 
 Началните идеи и концептуалната основа за създаването на инициативата **Open S.T.E.A.M.** и нейната практическа реализация **O’Club** са систематизирани в <a href="https://www.radevs.net/chradev/" target="_blank">отворения личен и професионален сайт</a> на създателя на концепцията и бъдещ учредител на формалната структура, имаща задължението да я пази и развива.
 
