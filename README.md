@@ -6,7 +6,7 @@
   <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer"><kbd>📄 License: CC BY-SA 4.0</kbd></a>
 </p>
 
-<img align="left" src="https://radevs.net" alt="O'Club Penrose Triangle Logo" width="135">
+<img align="left" src="https://www.radevs.net/chradev/O-Club/images/logo-amber.png" alt="O'Club Penrose Triangle Logo" width="135">
 
 **An autonomous physical and digital Open Source ecosystem for omni-directional, mutual STEAM learning by doing, Edge AI and robotics experimentation, and circular resource sharing.**
 
