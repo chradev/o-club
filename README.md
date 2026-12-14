@@ -18,7 +18,7 @@
 
 ## 🌐 Official Portal & Interactive Documentation
 All latest documents, multilingual one-page summaries (BG / EN / DE / FR), financial simulations, and interactive flipbooks are hosted on the official portal:
-* **Main Portal (Interactive Hub & Flipbooks):** <a href="https://radevs.net/O-Club/" target="_blank" rel="noopener noreferrer">O'Club Official Web Portal</a>
+* **Main Portal (Interactive Hub & Flipbooks):** <a href="https://www.radevs.net/chradev/O-Club/" target="_blank" rel="noopener noreferrer">O'Club Official Web Portal</a>
 * **Master Blueprint v3.6 (Read on GitHub):** <a href="blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer">O-Club_Master_Blueprint_v3.6.md</a>
 * **Master Blueprint v3.6 (PDF Download):** <a href="blueprint/O-Club_Master_Blueprint_v3.6.pdf" target="_blank" rel="noopener noreferrer">O-Club_Master_Blueprint_v3.6.pdf</a>
 
