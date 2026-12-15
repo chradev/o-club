@@ -3,6 +3,7 @@
 <p>
   <a href="https://www.radevs.net/chradev/O-Club/" target="_blank" rel="noopener noreferrer"><kbd>🌐 Official Portal</kbd></a>
   <a href="blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer"><kbd>📘 Master Blueprint v3.6</kbd></a>
+  <a href="https://doi.org/10.5281/zenodo.25217421" target="_blank" rel="noopener noreferrer"><kbd>🎓 DOI: 10.5281/zenodo.25217421</kbd></a>
   <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer"><kbd>📄 License: CC BY-SA 4.0</kbd></a>
 </p>
 
