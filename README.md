@@ -53,7 +53,7 @@ Inspired by the phrase *o'clock*, the **O'** stands for *omni*—a non-hierarchi
 ## 📍 Pilot Location & Governance
 * **Pilot Micro-district:** Trakiya, Plovdiv, Bulgaria (60 GHz PtMP wireless backbone & community hubs).
 * **Open Licensing:** MIT / Apache / GPL (Software), CERN OHL (Hardware), CC BY-SA 4.0 (Educational Content).
-* **Founder:** Christo Radev ([Website](https://radevs.net/chradev) | [LinkedIn](https://www.linkedin.com/in/chradev) | [ResearchGate](https://www.researchgate.net/profile/Christo-Radev) | [ORCID](https://doi.org/10.5281/zenodo.25217421))
+* **Founder:** Christo Radev ([Website](https://radevs.net/chradev) | [LinkedIn](https://www.linkedin.com/in/chradev) | [ResearchGate](https://www.researchgate.net/profile/Christo-Radev) | [ORCID](https://orcid.org/0000-0002-7448-9852))
 
 ## 📄 Licensing & Brand Policy
 * **Documentation, Blueprint & Educational Frameworks:** Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You are free to share, translate, and adapt the methodology with attribution and under the same license.
