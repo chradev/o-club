@@ -2,8 +2,8 @@
 
 <p>
   <a href="https://www.radevs.net/chradev/O-Club/" target="_blank" rel="noopener noreferrer"><kbd>🌐 Official Portal</kbd></a>
-  <a href="blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer"><kbd>📘 Master Blueprint v3.6</kbd></a>
-  <a href="https://doi.org/10.5281/zenodo.25217421" target="_blank" rel="noopener noreferrer"><kbd>🎓 DOI: 10.5281/zenodo.25217421</kbd></a>
+  <a href="blueprint/O-Club_Master_Blueprint_v3.7.md" target="_blank" rel="noopener noreferrer"><kbd>📘 Master Blueprint v3.7</kbd></a>
+  <a href="https://doi.org/10.5281/zenodo.25217420" target="_blank" rel="noopener noreferrer"><kbd>🎓 DOI: 10.5281/zenodo.25217420</kbd></a>
   <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer"><kbd>📄 License: CC BY-SA 4.0</kbd></a>
 </p>
 
@@ -20,9 +20,9 @@
 ## 🌐 Official Portal & Interactive Documentation
 All latest documents, multilingual one-page summaries (BG / EN / DE / FR), financial simulations, and interactive flipbooks are hosted on the official portal:
 * **Main Portal (Interactive Hub & Flipbooks):** <a href="https://www.radevs.net/chradev/O-Club/" target="_blank" rel="noopener noreferrer">O'Club Official Web Portal</a>
-* **Master Blueprint v3.6 (Read on GitHub):** <a href="blueprint/O-Club_Master_Blueprint_v3.6.md" target="_blank" rel="noopener noreferrer">O-Club_Master_Blueprint_v3.6.md</a>
-* **Master Blueprint v3.6 (PDF Download):** <a href="blueprint/O-Club_Master_Blueprint_v3.6.pdf" target="_blank" rel="noopener noreferrer">O-Club_Master_Blueprint_v3.6.pdf</a>
-* **Scientific Preprint & Citation (Zenodo DOI):** <a href="https://doi.org/10.5281/zenodo.25217421" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25217421</a>
+* **Master Blueprint v3.7 (Read on GitHub):** <a href="blueprint/O-Club_Master_Blueprint_v3.7.md" target="_blank" rel="noopener noreferrer">O-Club_Master_Blueprint_v3.7.md</a>
+* **Master Blueprint v3.7 (PDF Download):** <a href="blueprint/O-Club_Master_Blueprint_v3.7.pdf" target="_blank" rel="noopener noreferrer">O-Club_Master_Blueprint_v3.7.pdf</a>
+* **Scientific Preprint & Citation (Zenodo DOI):** <a href="https://doi.org/10.5281/zenodo.25217420" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25217420</a>
 
 ---
 
