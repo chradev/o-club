@@ -374,7 +374,7 @@ Uniting all ages — from preschoolers to PhDs and industry veterans — around 
 * **Изследователски и професионални мрежи:** Документацията е свързана с официалния изследователски профил в **ORCID** (`0000-0002-7448-9852`), научната мрежа **ResearchGate** (с публичен достъп до пълния текст) и професионалната общност **LinkedIn**.
 * **Отворен код и репликация (GitHub):** Изходният код на портала, документацията, генеративните скриптове за логото (`chradev/o-club`), роботизираната платформа (`chradev/Adroid`) и четецът (`chradev/mviewerjs`) са публично достъпни под хибридни отворени лицензи (**CC BY-SA 4.0** / **MIT**), позволявайки на всяка общност да разгърне собствено локално огледало на екосистемата.
 
-## 15. Отворен архив, предистория и отправна база знания<a href="https://www.radevs.net/chradev/" target="_blank"><img src="https://www.radevs.net/chradev/projects/mViewerJS/books/mds/O-Club/O-Club-founder-web-site.png" width="33%" style="margin-left: 2%;" align="right" alt="Отворен архив на Open S.T.E.A.M. и O’Club"></a>
+## 15. Отворен архив, предистория и отправна база знания<a href="https://www.radevs.net/chradev/" target="_blank"><img src="https://www.radevs.net/chradev/O-Club/blueprint/O-Club-founder-web-site.png" width="33%" style="margin-left: 2%;" align="right" alt="Отворен архив на Open S.T.E.A.M. и O’Club"></a>
 
 Началните идеи и концептуалната основа за създаването на инициативата **Open S.T.E.A.M.** и нейната практическа реализация **O’Club** са систематизирани в <a href="https://www.radevs.net/chradev/" target="_blank">отворения личен и професионален сайт</a> на създателя на концепцията и бъдещ учредител на формалната структура, имаща задължението да я пази и развива.
 
